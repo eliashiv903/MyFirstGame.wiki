@@ -8,7 +8,8 @@
 **Fruit class:** A class that builds a fruit variable that contains all the data on the fruit.       
 **GameResultsInformation  class:** Gets information about the games and the results and arranges the, 
   information that can be displayed in a user-friendly way.
-  I have built two functions that conveniently arrange useful information.        
-
+  I have built two functions that conveniently arrange useful information.           
+**MainPlayAutomatic class:** Launches the game and sends it to the
+  appropriate class if it is a stage if 1 2 or 3 robots
 
 
