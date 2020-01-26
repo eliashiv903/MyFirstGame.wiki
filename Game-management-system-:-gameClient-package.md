@@ -4,8 +4,8 @@
 Explanation: Runs the game on the server and updates the graphical interface, each class by number of bots.  
 Central functions:
 public  void test1(WindowMange window)-Initializes the server and graphical interface to the desired graph and runs the game. 
-public  static void thread(game_service game)-During the whole game move the robots move forward. 
-**AlgoGameRooboteStart class:** 
+public  static void thread(game_service game)-During the whole game move the robots move forward.    
+ **AlgoGameRooboteStart class:** 
 Explanation: An algorithm that selects where to put the robots at the beginning of the game based on the value of the highest fruit.   
 public AlgoGameRooboteStart(game_service game,int numGame)-A constructor that initializes the test of where to place the robots at the beginning of the game. 
 public void getEdgeMaxValueFruit1-3() - Sets each robot a different starting point based on the fruit value.  
