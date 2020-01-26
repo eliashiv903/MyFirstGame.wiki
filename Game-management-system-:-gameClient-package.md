@@ -5,8 +5,8 @@
 **AlgoGameWhereTheRoobotsGo class**:An algorithm that selects a different target for each robot in the game according to the distance.     
 **WindowMange class**:Responsible for realizing the game for a comfortable visual interface and  changes taking place in the game.  
 **KML_game class:** Exports the graph and bots in the game to a kml file and allows them to be displayed at execution time.        
-** Fruit class:** A class that builds a fruit variable that contains all the data on the fruit.       
-** GameResultsInformation  class:** Gets information about the games and the results and arranges the, 
+**Fruit class:** A class that builds a fruit variable that contains all the data on the fruit.       
+**GameResultsInformation  class:** Gets information about the games and the results and arranges the, 
   information that can be displayed in a user-friendly way.
   I have built two functions that conveniently arrange useful information.        
 
